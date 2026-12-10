@@ -1,6 +1,8 @@
+## Project Repository
+
+**GitHub Repository:** [CMP7001 Measles Discrete-Event Simulation](https://github.com/eedaanusha623-cyber/COM7039)
+
 # CMP7001 -- Measles Discrete-Event Simulation
-- Student name: Eeda Anusha
-- Student ID: St20373234
 
 A Java-based discrete-event simulation of measles transmission across
 seven Welsh health boards. The project models disease progression,
@@ -11,6 +13,11 @@ comparing simulations.
 > **Academic project:** Results are model-based outputs under stated
 > assumptions. They are not official public-health forecasts or medical
 > advice.
+
+## Student details
+
+- **Student name:** Eeda Anusha
+- **Student ID:** St20373234
 
 ## Project overview
 
