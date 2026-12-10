@@ -1,0 +1,25 @@
+
+# Compiled Java output
+out/
+out-test/
+*.class
+
+# Java build files
+target/
+
+# IDE settings
+.idea/
+*.iml
+
+# VS Code local settings
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
