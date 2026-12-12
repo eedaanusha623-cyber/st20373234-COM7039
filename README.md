@@ -18,6 +18,8 @@ comparing simulations.
 
 - **Student name:** Eeda Anusha
 - **Student ID:** St20373234
+- **Student name:** Nishitha eluri
+- **Student ID:** St20367773
 
 ## Project overview
 
